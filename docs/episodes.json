@@ -47,18 +47,6 @@
   "size": 34476478,
   "mime": "audio/mp4"
  },
- "z_T9hJqm-9s": {
-  "id": "z_T9hJqm-9s",
-  "title": "#88 ICUで腸管蠕動促進薬、いつ使う？ 胃内残量・嘔吐・腹部膨満での実践【お便り回答】",
-  "description": "今回もお便り回答です！\n経腸栄養を始めたのに胃内容が戻ってくる、嘔吐する、お腹が張って腸が動かない――そんなとき、腸管蠕動促進薬はどのタイミングで使うのでしょうか？\n \n・鎮静やオピオイドをどこまで見直すか\n・エリスロマイシンやメトクロプラミド、漢方、ネオスチグミンなどをどう使うか\n・胃内残量をどう捉えるか\n・QT延長にどう注意するか\n・原因検索として、機械的閉塞、CDI、NOMI、循環不全などをどう考えるか\n\nを実臨床ベースで議論します\n\n\n----------------\nhttps://x.com/ICU_talk\n\nお便りフォームを作成しました。番組のご感想やご質問、取り上げてほしいテーマなど、ぜひ皆さんからのお便りをお待ちしております。https://forms.gle/9Xa6bfKaexNLishk9\n\n\n-----------------\n「ICUトーク」では、集中治療専門医の小林宏維と小谷祐樹が、集中治療の魅力や診療の知識、キャリア形成のヒントを楽しくお届けします。エビデンスの日常診療での活かし方、研究活動の実際や集中治療医としてのキャリア形成など、若手医師や医療従事者が直面する課題に寄り添った内容です。\n\n小林宏維\n総合内科を基盤とし、国内で集中治療の研鑽を積んだ後、アメリカでMMScの学位取得とリサーチフェローを経験。さらにカナダに渡り集中治療クリニカルフェローシップを修了、2024年秋から帰国し集中治療医として診療しています。幅広い経験を基に、臨床現場での診療に留まらず若手医師の教育やキャリア支援、研究活動にも積極的に取り組んでいます。特に注力しているのは敗血症、呼吸不全、重症病態での治療効果の異質性。\nXアカウント:⁠⁠https://x.com/hirotadaMD⁠⁠ @hirotadaMD\n\n小谷祐樹\n救急医療をベースに集中治療のトレーニングを進めつつ、臨床研究にも積極的に取り組む。イタリアでの2年間の研究留学を経て、2024年春に帰国。国内外の研究者との連携による研究発信は継続しつつ、エビデンスに基づいた診療とその実践に力を注いでいます。また、キャリア形成支援や海外留学に関するアドバイスを通じて、若手医師サポートにも尽力。特に関心のある分野は循環動態管理、生理学的困難気道、急性腎障害。\nXアカウント：⁠⁠https://x.com/Yukikotani5⁠⁠  @yukikotani5946  \n\nMusic in episode from Friends music by ikson™",
-  "upload_date": "20260908",
-  "timestamp": 1788858006,
-  "duration": 1624,
-  "thumbnail": "https://i.ytimg.com/vi/z_T9hJqm-9s/maxresdefault.jpg",
-  "file": "ep-z_T9hJqm-9s.m4a",
-  "size": 26278362,
-  "mime": "audio/mp4"
- },
  "9BQJnsqzH2c": {
   "id": "9BQJnsqzH2c",
   "title": "#77 ICU・ERで緊張しなくなる日は来る？ 若手医師の不安・緊張との付き合い方【お便り回答】",
@@ -1255,6 +1243,18 @@
   "thumbnail": "https://i.ytimg.com/vi_webp/48V2n9HJDpg/maxresdefault.webp",
   "file": "ep-48V2n9HJDpg.m4a",
   "size": 45075505,
+  "mime": "audio/mp4"
+ },
+ "7cnm6pItL5s": {
+  "id": "7cnm6pItL5s",
+  "title": "Ten Myths in Sepsis Care (Part 1) | INTENSIVIST × ICU Talk #101 | Full English Edition",
+  "description": "Does every patient with septic shock need 30 mL/kg? Does a high lactate automatically mean more fluids? In this English edition of ICU Talk, two intensivists discuss five common assumptions about early sepsis resuscitation.\n\nThis episode is a collaboration with INTENSIVIST, a Japanese critical care journal focused on evidence and its application in practice.\n\n1. Initial fluids: 30 mL/kg for everyone?\n2. High lactate: always more fluid?\n3. Vasopressors only after fluids?\n4. Starting norepinephrine through a peripheral IV\n5. Initial MAP targets and chronic hypertension\n\nEnglish graphics, captions and dubbed narration.\nOriginal Japanese episode: https://youtu.be/48V2n9HJDpg\n\n#ICUTalk #Sepsis #CriticalCare",
+  "upload_date": "20261210",
+  "timestamp": 1796864419,
+  "duration": 2739,
+  "thumbnail": "https://i.ytimg.com/vi/7cnm6pItL5s/maxresdefault.jpg",
+  "file": "ep-7cnm6pItL5s.m4a",
+  "size": 44315290,
   "mime": "audio/mp4"
  }
 }
